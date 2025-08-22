@@ -1,0 +1,16 @@
+﻿ID,Título,Módulo,Pasos,Resultado Esperado,Prioridad
+TC-01,Búsqueda simple por palabra clave,Home,Usuario escribe 'laptop' y presiona buscar,Listado muestra resultados relacionados,Alta
+TC-02,Búsqueda con filtros,Resultados,Aplicar filtro por precio y marca,Listado muestra productos filtrados correctamente,Alta
+TC-03,Ordenar por precio asc,Resultados,Seleccionar 'precio: bajo a alto',El orden respeta el criterio ascendente,Media
+TC-04,Acceder a PDP,Resultados,Click sobre un producto,Se muestra PDP del producto seleccionado,Alta
+TC-05,Imágenes en PDP,PDP,Navegar miniaturas de imágenes,Se actualiza imagen principal y no rompe layout,Media
+TC-06,Variantes (color/talla),PDP,Seleccionar variante disponible,"Precio/stock se actualizan, opción seleccionada visible",Alta
+TC-07,Añadir al carrito,PDP,Click en 'Agregar al carrito',"Carrito incrementa cantidad, muestra confirmación",Alta
+TC-08,Actualizar cantidad en carrito,Carrito,Cambiar cantidad a 2,Subtotal se actualiza correctamente,Alta
+TC-09,Eliminar ítem del carrito,Carrito,Eliminar producto,Producto desaparece y total se recalcula,Alta
+TC-10,Checkout: validaciones obligatorias,Checkout,Enviar formulario vacío,Se muestran mensajes de campo requerido,Alta
+TC-11,Checkout: email inválido,Checkout,Ingresar email 'abc',Error de validación de email,Alta
+TC-12,Checkout: dirección válida,Checkout,Completar dirección y continuar,Se permite continuar al resumen,Media
+TC-13,Resumen de orden,Resumen,Revisar totales y productos,"Totales consistentes (subtotales, impuestos)",Alta
+TC-14,Sesión expirada,Checkout,Esperar inactividad y continuar,Mensaje de sesión expirada (si aplica),Baja
+TC-15,Rendimiento básico,General,Cargar home en < 3s (conexión normal),TTFB dentro de umbral esperado,Baja

@@ -1,0 +1,6 @@
+﻿ID,Título,Módulo,Severidad,Prioridad,Pasos para Reproducir,Resultado Actual,Resultado Esperado,Notas
+BUG-001,Checkout acepta email sin '@',Checkout,Crítico,Alta,Ingresar 'abc' en email y continuar,Se continúa sin error,Debe bloquear y mostrar mensaje de email inválido,No reproducido en móvil
+BUG-002,Subtotal no actualiza al cambiar cantidad,Carrito,Mayor,Alta,Cambiar cantidad de 1→2,Subtotal sin cambios,Subtotal debe duplicarse,Reproducible 3/5 intentos
+BUG-003,Imagen principal no cambia al seleccionar miniatura,PDP,Medio,Media,Click miniatura 2,Permanece imagen 1,Debe cambiar a imagen 2,Solo en Firefox
+BUG-004,Filtro de precio ignora límite superior,Resultados,Menor,Media,Set rango 100–200,Muestra productos >200,Respetar rango,Ver logs de red
+BUG-005,Botón 'Agregar al carrito' sin feedback,PDP,Menor,Baja,Click botón,No hay loader/toast,Mostrar feedback de acción,No bloqueante
